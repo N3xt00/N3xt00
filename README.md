@@ -1,8 +1,8 @@
-# 💫 About Me:
+# 💫 Sobre Mim:
 Estudando na área de Desenvolvimento de Sistemas, criando diversos projetos básicos para fins de estudo e treino. <br>Atualmente estudando: HTML, CSS, JavaScript, C#, PHP.<br>Buscando conhecimento em outras áreas, como Cibersegurança.
 
 
-## 🌐 Socials:
+## 🌐 Redes Sociais:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@gio.mtns_) 
 
 # 💻 Tech Stack:
